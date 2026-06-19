@@ -1,1 +1,8 @@
 projeto de controle de versoes 
+aluno:Eduardo lima da silva
+curso:fullStack
+cronograma:
+levantamento de requisitos
+desenvolvimento
+teste
+o git permite controla versoes de arquivos
